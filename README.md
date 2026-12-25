@@ -4,7 +4,7 @@
 
 ## Download
 
-Latest version: [nn.PokerFace_1.9.jar](https://github.com/NicolasVautrin/PokerFace/releases/download/v1.9/nn.PokerFace_1.9.jar)
+Latest version: [nn.PokerFace_1.9.1.jar](https://github.com/NicolasVautrin/PokerFace/releases/download/v1.9.1/nn.PokerFace_1.9.1.jar)
 
 Copy the file into the `robots` folder of your Robocode installation. The robot is compiled for Java 8 and also runs on newer versions.
 
@@ -19,9 +19,14 @@ The networks were trained offline. The robot has no table of known opponents and
 
 ## Versions
 
-| Version | Date       | Changes              |
-|:--------|:-----------|:---------------------|
-| 1.9     | 2026-12-23 | First public release |
+| Version | Date       | Changes                                                        |
+|:--------|:-----------|:---------------------------------------------------------------|
+| 1.9.1   | 2026-12-25 | Declares the use of an LLM. The robot plays exactly as in 1.9. |
+| 1.9     | 2026-12-23 | First public release                                           |
+
+## Use of AI
+
+Most of the code was written by an LLM, Claude Opus 5.6, under the direction of the author. The robot declares it with the [LLMProperties](https://robowiki.net/wiki/LLMProperties) `robot.llm` and `robot.llm.model`.
 
 ## Thanks
 
